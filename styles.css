@@ -94,3 +94,31 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
   .hero h1 { font-size: 3.2rem; }.hero-visual img { height: 270px; }.feature-grid { grid-template-columns: 1fr; }.feature-card-large { grid-column: auto; }.feature-card { min-height: 230px; }
   .action-links a { font-size: 1.05rem; }.site-footer { display: grid; gap: .6rem; }.map-legend { display: grid; gap: .55rem; }#research-map { height: 390px; }
 }
+
+.map-tools { margin: 0 8% 1rem; padding: 1.25rem; background: #EFEAE0; display: grid; grid-template-columns: 1fr; gap: .6rem; }
+.search-label, .filter-row label { font-size: .75rem; font-weight: 700; color: var(--olive-dark); }
+.map-tools input, .map-tools select { width: 100%; max-width: 620px; border: 1px solid #CFC5B6; background: var(--cream); color: var(--ink); padding: .8rem .9rem; border-radius: 2px; font: .9rem var(--sans); }
+.filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-top: .3rem; }
+.filter-row select { width: auto; min-width: 230px; }
+.reset-button, .card-map-button { border: 1px solid var(--olive); color: var(--olive-dark); background: transparent; padding: .7rem .95rem; font: 700 .76rem var(--sans); cursor: pointer; }
+.result-count { margin: 0; color: var(--muted); font-size: .72rem; }
+.location-results { margin: 2.5rem 8% 1rem; }
+.results-heading { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+.results-heading h2 { font: 600 1.8rem var(--serif); margin: 0; }
+.results-heading p { color: var(--muted); font-size: .75rem; }
+.location-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.location-card { background: #EFEAE0; padding: 1.25rem; min-height: 190px; }
+.location-card h3 { font: 600 1.2rem var(--serif); margin: .35rem 0; }
+.location-card > p:not(.popup-category) { font-size: .78rem; color: #625D53; }
+.location-card .card-map-button { margin-top: .35rem; }
+.empty-results { color: var(--muted); font-size: .9rem; }
+@media (max-width: 850px) {
+  .map-tools, .location-results { margin-left: 6%; margin-right: 6%; }
+  .location-cards { grid-template-columns: repeat(2, 1fr); }
+  .results-heading { display: block; }
+}
+@media (max-width: 560px) {
+  .location-cards { grid-template-columns: 1fr; }
+  .filter-row { align-items: stretch; flex-direction: column; }
+  .filter-row select { width: 100%; }
+}

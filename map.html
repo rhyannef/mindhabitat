@@ -23,6 +23,21 @@
       <h1>Explore environmental justice <em>by place.</em></h1>
       <p>Use the map to explore examples of environmental research and community-level environmental concerns. Select a marker to see its details and follow the source link.</p>
     </section>
+    <section class="map-tools" aria-label="Map search and filters">
+      <label class="search-label" for="location-search">Search locations or topics</label>
+      <input id="location-search" type="search" placeholder="Try a city, state, or environmental issue">
+      <div class="filter-row">
+        <label for="category-filter">Filter by issue</label>
+        <select id="category-filter">
+          <option value="all">All categories</option>
+          <option value="Air & industrial pollution">Air & industrial pollution</option>
+          <option value="Water quality">Water quality</option>
+          <option value="Green-space access">Green-space access</option>
+        </select>
+        <button id="reset-filters" class="reset-button" type="button">Reset</button>
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite">Loading research locations…</p>
+    </section>
     <div class="map-legend">
       <span><i class="legend-dot dot-air"></i> Air & industrial pollution</span>
       <span><i class="legend-dot dot-water"></i> Water quality</span>
@@ -30,6 +45,10 @@
       <span class="legend-disclaimer">Demo markers are illustrative placeholders—not verified case-study records.</span>
     </div>
     <div id="research-map" role="application" aria-label="Interactive map of research locations in the United States"></div>
+    <section class="location-results" aria-labelledby="results-heading">
+      <div class="results-heading"><h2 id="results-heading">Locations in this view</h2><p>Select a result to focus the map on its marker.</p></div>
+      <div id="location-cards" class="location-cards"></div>
+    </section>
     <div class="map-below">
       <div><p class="eyebrow">HOW TO USE THIS MAP</p><h2>Start with a location.</h2></div>
       <p>Each finished entry should identify the location, environmental issue, study or report, publication date, key finding, and a link to the original source. Be clear about whether a source measures exposure, health outcomes, or both.</p>
@@ -38,6 +57,8 @@
   </main>
   <footer class="site-footer"><a class="wordmark wordmark-footer" href="index.html">mind <span>&</span> habitat<span class="period">.</span></a><p>An independent educational project.</p><span>© <span id="year"></span> Mind & Habitat Project</span></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="js/main.js"></script><script src="js/map.js"></script>
+  <script src="js/main.js"></script>
+  <script src="data/locations.js"></script>
+  <script src="js/map.js"></script>
 </body>
 </html>
