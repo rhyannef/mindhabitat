@@ -4,7 +4,7 @@
   const mapElement = document.getElementById("research-map");
   if (!mapElement || !window.L) return;
 
-  const map = L.map(mapElement, { scrollWheelZoom: false }).setView([39.5, -98.35], 4);
+  const map = L.map(mapElement, { scrollWheelZoom: false }).setView([43.04, 87.91], 4);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 18,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
