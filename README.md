@@ -1,4 +1,4 @@
-# Mind & Habitat Project — starter website
+# Mind & Habitat Project 
 
 A responsive, static website starter for the Mind & Habitat environmental psychology and environmental justice project.
 
@@ -30,7 +30,7 @@ Then visit `http://localhost:8000`.
 5. Choose branch `main` and folder `/(root)`, then Save.
 6. Wait for the deployment to finish. Your site URL will look like `https://YOUR-USERNAME.github.io/mind-and-habitat/`.
 
-GitHub Pages on GitHub Free requires a public repository. The published site is public, so do not commit private information, unpublished participant data, or anything you do not want publicly accessible.
+
 
 ## Before publishing research content
 
