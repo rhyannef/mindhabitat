@@ -1,6 +1,6 @@
-# Mind & Habitat Project 
+# Mind and habitat proj
 
-A responsive, static website starter for the Mind & Habitat environmental psychology and environmental justice project.
+A responsive, static website starter for  Mind & Habitat environmental psychology and environmental justice project.
 
 ## What's included
 
