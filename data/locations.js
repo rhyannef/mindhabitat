@@ -2,8 +2,8 @@
 // Do not publish a marker as a documented case study until you have checked its source.
 window.researchLocations = [
   {
-    name: "Example location: Cancer Alley region",
-    coordinates: [30.15, -90.45],
+    name: "Milwaukee, Wisconsin",
+    coordinates: [43.04, 87.91],
     category: "Air & industrial pollution",
     note: "Illustrative placeholder. Add a verified study or report describing the location, methods, findings, and limitations.",
     sourceTitle: "Add verified source title",
