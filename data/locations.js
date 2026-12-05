@@ -4,7 +4,7 @@ window.researchLocations = [
   {
     name: "Milwaukee, Wisconsin",
     coordinates: [43.04, -87.91],
-    category: "Air & industrial pollution",
+    category: "Socioeconomic disparities",
     note: "Illustrative placeholder. Add a verified study or report describing the location, methods, findings, and limitations.",
     sourceTitle: "Add verified source title",
     sourceUrl: "https://www.epa.gov/environmentaljustice"
