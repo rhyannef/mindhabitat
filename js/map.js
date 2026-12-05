@@ -14,7 +14,8 @@
   const colors = {
     "Air & industrial pollution": "#A77B55",
     "Water quality": "#668A9B",
-    "Green-space access": "#78836A"
+    "Green-space access": "#78836A",
+    "Socioeconomic disparities": "#927071"
   };
 
   const searchInput = document.getElementById("location-search");
