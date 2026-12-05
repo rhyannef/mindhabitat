@@ -5,9 +5,9 @@ window.researchLocations = [
     name: "Milwaukee, Wisconsin",
     coordinates: [43.04, -87.91],
     category: "Socioeconomic disparities",
-    note: "Illustrative placeholder. Add a verified study or report describing the location, methods, findings, and limitations.",
-    sourceTitle: "Add verified source title",
-    sourceUrl: "https://www.epa.gov/environmentaljustice"
+    note: "A study examining how racism affected Black Americans' mental health. Participants aged 18 or older were assessed via self-report surveys.",
+    sourceTitle: "Social and environmental adversity predict poor mental health in a Milwaukee, WI community sample",
+    sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454#abs0010"
   },
   {
     name: "Example location: Flint, Michigan",
@@ -37,8 +37,8 @@ window.researchLocations = [
     name: "Warren County, North Carolina",
     coordinates: [36.40, -78.10],
     category: "Socioeconomic disparities",
-    note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
-    sourceTitle: "Add verified source title",
-    sourceUrl: "https://www.epa.gov/environmentaljustice"
+    note: "Warren County, NC residents faced PCB-laced dirt being buried in their community and protested. The movement is quintessential when discussing environmental racism, as it inspired the coining of the phrase.",
+    sourceTitle: "Dumping on Warren County",
+    sourceUrl: "https://www.facingsouth.org/2022/09/archives-dumping-warren-county"
   },
 ];
