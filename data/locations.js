@@ -41,4 +41,11 @@ window.researchLocations = [
     sourceTitle: "Dumping on Warren County",
     sourceUrl: "https://www.facingsouth.org/2022/09/archives-dumping-warren-county"
   },
+  {name: "Chicago metropolitan area",
+    coordinates: [41.87, -87.65],
+    category: "Air & industrial pollution",
+    note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
+    sourceTitle: "Environmental Stressors: The Mental Health Impacts of Living Near Industrial Activity",
+    sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162363/"
+  },
 ];
