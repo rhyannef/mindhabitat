@@ -27,7 +27,7 @@ window.researchLocations = [
   },
   {
     name: "Cancer Alley, Louisiana",
-    coordinates: [2.2, 6.6],
+    coordinates: [30.15, -90.45],
     category: "Air & industrial pollution",
     note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
     sourceTitle: "Add verified source title",
