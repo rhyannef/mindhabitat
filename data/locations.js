@@ -33,4 +33,12 @@ window.researchLocations = [
     sourceTitle: "Add verified source title",
     sourceUrl: "https://www.epa.gov/environmentaljustice"
   },
+  {
+    name: "Warren County, North Carolina",
+    coordinates: [36.40, -78.10],
+    category: "Socioeconomic disparities",
+    note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
+    sourceTitle: "Add verified source title",
+    sourceUrl: "https://www.epa.gov/environmentaljustice"
+  },
 ];
