@@ -7,7 +7,7 @@ window.researchLocations = [
     category: "Socioeconomic disparities",
     note: "A study examining how racism affected Black Americans' mental health. Participants aged 18 or older were assessed via self-report surveys.",
     sourceTitle: "Social and environmental adversity predict poor mental health in a Milwaukee, WI community sample",
-    sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454#abs0010"
+    sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454"
   },
   {
     name: "Example location: Flint, Michigan",
