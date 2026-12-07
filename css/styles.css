@@ -122,3 +122,46 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
   .filter-row { align-items: stretch; flex-direction: column; }
   .filter-row select { width: 100%; }
 }
+
+/* REFERENCES PAGE */
+
+.content-section {
+  padding: 2rem 8% 5rem;
+  max-width: 1100px;
+}
+
+.content-section h2 {
+  font: 600 2rem var(--serif);
+  margin-bottom: 1rem;
+}
+
+.content-section p {
+  color: #665F54;
+  max-width: 750px;
+  line-height: 1.8;
+}
+
+.reference-list {
+  margin-top: 2rem;
+}
+
+.reference-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.reference-item h3 {
+  font: 600 1.2rem var(--serif);
+  margin-bottom: .5rem;
+}
+
+.reference-item p {
+  font-size: .88rem;
+}
+
+.reference-item a {
+  color: var(--olive-dark);
+  font-weight: 700;
+  font-size: .85rem;
+}
+
