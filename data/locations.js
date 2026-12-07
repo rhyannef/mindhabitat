@@ -21,8 +21,8 @@ window.researchLocations = [
     name: "Example location: Urban green-space study",
     coordinates: [40.7128, -74.0060],
     category: "Green-space access",
-    note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
-    sourceTitle: "Add verified source title",
+    note: "Illustrative placeholder. Replace with a specific study later.",
+    sourceTitle: "Add  source title",
     sourceUrl: "https://www.epa.gov/environmentaljustice"
   },
   {
@@ -30,8 +30,8 @@ window.researchLocations = [
     coordinates: [30.15, -90.45],
     category: "Air & industrial pollution",
     note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
-    sourceTitle: "Add verified source title",
-    sourceUrl: "https://www.epa.gov/environmentaljustice"
+    sourceTitle: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
+    sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/"
   },
   {
     name: "Warren County, North Carolina",
