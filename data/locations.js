@@ -1,5 +1,5 @@
-// Replace these illustrative examples with verified locations and source details.
-// Do not publish a marker as a documented case study until you have checked its source.
+// Replace these  examples with verified locations and source details.
+// uhgggh edit the sources.
 window.researchLocations = [
   {
     name: "Milwaukee, Wisconsin",
