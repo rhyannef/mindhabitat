@@ -65,19 +65,78 @@
       return;
     }
 
-    filtered.forEach(item => {
-      const card = document.createElement("article");
-      card.className = "location-card";
-      card.innerHTML = `<p class="popup-category">${escapeHTML(item.category)}</p>
-        <h3>${escapeHTML(item.name)}</h3>
-        <p>${escapeHTML(item.note)}</p>
-        <button class="card-map-button" type="button">View on map ↗</button>`;
-      card.querySelector("button").addEventListener("click", () => {
-        map.setView(item.coordinates, 7, { animate: true });
-        markers.get(item.name)?.openPopup();
+    
+filtered.forEach(item => {
+  const card = document.createElement("article");
+  card.className = "location-card";
+
+  card.innerHTML = `
+    <p class="popup-category">${escapeHTML(item.category)}</p>
+    <h3>${escapeHTML(item.name)}</h3>
+    <p>${escapeHTML(item.note)}</p>
+
+    <div class="card-actions">
+      <button class="card-map-button" type="button">
+        View on map ↗
+      </button>
+
+      <button class="card-findings-button" type="button">
+        Key findings +
+      </button>
+    </div>
+  `;
+
+  // View the location on the map
+  card.querySelector(".card-map-button").addEventListener("click", () => {
+    map.setView(item.coordinates, 7, { animate: true });
+    markers.get(item.name)?.openPopup();
+  });
+
+  // Open the research findings dialog
+  card.querySelector(".card-findings-button").addEventListener("click", () => {
+    const dialog = document.getElementById("studyDialog");
+
+    document.getElementById("studyTitle").textContent =
+      item.sourceTitle || item.name;
+
+    document.getElementById("studyDescription").textContent =
+      item.studyDetails || "Study overview coming soon.";
+
+    const findingsList = document.getElementById("studyFindings");
+    findingsList.replaceChildren();
+
+    if (item.keyFindings && item.keyFindings.length > 0) {
+      item.keyFindings.forEach(finding => {
+        const li = document.createElement("li");
+        li.textContent = finding;
+        findingsList.appendChild(li);
       });
-      cardsContainer.appendChild(card);
-    });
+    } else {
+      const li = document.createElement("li");
+      li.textContent = "Key findings coming soon.";
+      findingsList.appendChild(li);
+    }
+    const whySection = document.getElementById("studyWhySection");
+    const whyText = document.getElementById("studyWhy");
+    if (item.whyItMatters) {
+      whyText.textContent = item.whyItMatters;
+      whySection.hidden = false;
+    } else {
+      whySection.hidden = true;
+    }
+    const sourceLink = document.getElementById("studySource");
+    if (item.sourceUrl) {
+      sourceLink.href = item.sourceUrl;
+      sourceLink.textContent = "Read original source ↗";
+      sourceLink.hidden = false;
+    } else {
+      sourceLink.hidden = true;
+    }
+    dialog.showModal();
+  });
+  cardsContainer.appendChild(card);
+});
+
   }
 
   searchInput?.addEventListener("input", renderResults);
