@@ -8,7 +8,7 @@ window.researchLocations = [
     note: "A study examining how racism affected Black Americans' mental health.",
     sourceTitle: "Social and environmental adversity predict poor mental health in a Milwaukee, WI community sample",
     sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454",
-    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
+    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also looked at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
       "finding 1",
       "finding 2",
@@ -24,7 +24,7 @@ window.researchLocations = [
     note: "A study examining the long-term psychiatric effects of the water crisis in Flint, Michigan.",
     sourceTitle: "Prevalence of Depression and Posttraumatic Stress Disorder in Flint, Michigan, 5 Years After the Onset of the Water Crisis",
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490512/",
-    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
+    studyDetails: "This study used surveys administered to participants aged 18 or older to assess any changes in behavior or mentality as a result of the Flint water crisis.",
     keyFindings: [
       "finding 1,",
       "finding 2,",
@@ -40,7 +40,7 @@ window.researchLocations = [
     note: "Placeholder. Replace with a specific study later.",
     sourceTitle: "Add  source title",
     sourceUrl: "https://www.epa.gov/",
-    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
+    studyDetails: "add study details.",
     keyFindings: [
       "finding 1,",
       "finding 2,",
@@ -56,7 +56,7 @@ window.researchLocations = [
     note: "A quantitative review on 'Cancer Alley,' an area of Louisiana with elevated cancer rates due to industrial pollution. ",
     sourceTitle: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/",
-    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
+    studyDetails: "This study used air toxics data from the EPA as well as cancer incidence rates from the Louisiana Tumor Registry. Statistical analyses were used to assess how industrial activity affected cancer risk.",
     keyFindings: [
       "finding 1,",
       "finding 2,",
@@ -72,8 +72,9 @@ window.researchLocations = [
     note: "Warren County, NC residents faced PCB-laced dirt being buried in their community and protested. The movement is quintessential when discussing environmental racism, as it inspired the coining of the phrase.",
     sourceTitle: "Dumping on Warren County",
     sourceUrl: "https://www.facingsouth.org/2022/09/archives-dumping-warren-county",
-    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
+    studyDetails: "This is not a scientific study or literature review, but rather an important historical case of environmental racism and resilience.",
     keyFindings: [
+      // will just be important sections from the history of Warren County
       "finding 1,",
       "finding 2,",
       "finding 3",
@@ -84,10 +85,10 @@ window.researchLocations = [
   {name: "Chicago metropolitan area",
     coordinates: [41.87, -87.65],
     category: "Air & industrial pollution",
-    note: "A literature review using data from the 1995 Community, Crime, and Health Survey, the 1990 U.S. Census, and the 1995 Toxic Release Inventory to figure out associations between industrial activity and mental health.",
+    note: "This review examined the impact of industrial activity on mental well-being in counties surrounding Chicago.",
     sourceTitle: "Environmental Stressors: The Mental Health Impacts of Living Near Industrial Activity",
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162363/",
-   studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
+   studyDetails: "A literature review using data from the 1995 Community, Crime, and Health Survey, the 1990 U.S. Census, and the 1995 Toxic Release Inventory to figure out associations between industrial activity and mental health.",
     keyFindings: [
       "finding 1,",
       "finding 2,",
