@@ -10,9 +10,9 @@ window.researchLocations = [
     sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1,"
-      "finding 2,"
-      "finding 3"
+      "finding 1",
+      "finding 2",
+      "finding 3",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
@@ -26,9 +26,9 @@ window.researchLocations = [
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490512/",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1,"
-      "finding 2,"
-      "finding 3"
+      "finding 1,",
+      "finding 2,",
+      "finding 3",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
@@ -42,9 +42,9 @@ window.researchLocations = [
     sourceUrl: "https://www.epa.gov/",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1,"
-      "finding 2,"
-      "finding 3"
+      "finding 1,",
+      "finding 2,",
+      "finding 3",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
@@ -58,9 +58,9 @@ window.researchLocations = [
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1,"
-      "finding 2,"
-      "finding 3"
+      "finding 1,",
+      "finding 2,",
+      "finding 3",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
@@ -74,9 +74,9 @@ window.researchLocations = [
     sourceUrl: "https://www.facingsouth.org/2022/09/archives-dumping-warren-county",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1,"
-      "finding 2,"
-      "finding 3"
+      "finding 1,",
+      "finding 2,",
+      "finding 3",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
@@ -89,9 +89,9 @@ window.researchLocations = [
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162363/",
    studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also lookeed at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1,"
-      "finding 2,"
-      "finding 3"
+      "finding 1,",
+      "finding 2,",
+      "finding 3",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
