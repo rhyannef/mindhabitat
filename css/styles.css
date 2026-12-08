@@ -275,4 +275,50 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
   .modal-header h3 {
     font-size: 1.6rem;
   }
+  
+/* RESEARCH FINDINGS CARD BUTTONS */
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.card-map-button,
+.card-findings-button {
+  flex: 1;
+  min-width: 110px;
+  padding: .7rem .65rem;
+  border: 1px solid var(--olive);
+  background: transparent;
+  color: var(--olive-dark);
+  font: 700 .72rem var(--sans);
+  cursor: pointer;
+}
+
+.card-map-button:hover,
+.card-findings-button:hover {
+  background: var(--olive-dark);
+  color: white;
+}
+
+#studyFindings {
+  padding-left: 1.25rem;
+}
+
+#studyFindings li {
+  padding: .4rem 0;
+  color: #625D53;
+  font-size: .88rem;
+  line-height: 1.7;
+}
+
+#studyWhy {
+  color: #625D53;
+  font-size: .88rem;
+  line-height: 1.7;
+}
+
 }
