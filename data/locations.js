@@ -10,26 +10,26 @@ window.researchLocations = [
     sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454"
   },
   {
-    name: "Example location: Flint, Michigan",
+    name: "Flint, Michigan",
     coordinates: [43.0125, -83.6875],
     category: "Water quality",
-    note: "Illustrative placeholder. Add a verified source and distinguish water-system history, exposure evidence, and measured health outcomes.",
-    sourceTitle: "Add verified source title",
-    sourceUrl: "https://www.epa.gov/environmentaljustice"
+    note: "A study examining the long-term psychiatric effects of the water crisis in Flint, Michigan.",
+    sourceTitle: "Prevalence of Depression and Posttraumatic Stress Disorder in Flint, Michigan, 5 Years After the Onset of the Water Crisis",
+    sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490512/"
   },
   {
-    name: "Example location: Urban green-space study",
+    name: "Example location",
     coordinates: [40.7128, -74.0060],
     category: "Green-space access",
-    note: "Illustrative placeholder. Replace with a specific study later.",
+    note: "Placeholder. Replace with a specific study later.",
     sourceTitle: "Add  source title",
-    sourceUrl: "https://www.epa.gov/environmentaljustice"
+    sourceUrl: "https://www.epa.gov/"
   },
   {
     name: "Cancer Alley, Louisiana",
     coordinates: [30.15, -90.45],
     category: "Air & industrial pollution",
-    note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
+    note: "A quantitative review on 'Cancer Alley,' an area of Louisiana with elevated cancer rates due to industrial pollution. ",
     sourceTitle: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/"
   },
@@ -44,8 +44,8 @@ window.researchLocations = [
   {name: "Chicago metropolitan area",
     coordinates: [41.87, -87.65],
     category: "Air & industrial pollution",
-    note: "Illustrative placeholder. Replace with a specific study area and research finding before publication.",
+    note: "A literature review using data from the 1995 Community, Crime, and Health Survey, the 1990 U.S. Census, and the 1995 Toxic Release Inventory to figure out associations between industrial activity and mental health.",
     sourceTitle: "Environmental Stressors: The Mental Health Impacts of Living Near Industrial Activity",
-    sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162363/"
+    sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162363/#"
   },
 ];
