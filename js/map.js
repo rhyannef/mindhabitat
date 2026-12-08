@@ -1,5 +1,5 @@
 // Interactive Leaflet map with searchable, filterable research locations.
-// The sample data is illustrative only; replace it with verified studies before publication.
+// replace sample data
 (() => {
   const mapElement = document.getElementById("research-map");
   if (!mapElement || !window.L) return;
