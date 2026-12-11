@@ -111,6 +111,8 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
 .location-card h3 { font: 600 1.2rem var(--serif); margin: .35rem 0; }
 .location-card > p:not(.popup-category) { font-size: .78rem; color: #625D53; }
 .location-card .card-map-button { margin-top: .35rem; }
+.findings-card { border: 1px solid var(--olive); color: var(--olive-dark); background: transparent; padding: .7rem .95rem; font: 700 .76rem var(--sans); cursor: pointer; }
+.card-findings-button { margin-top: .35rem;}
 .empty-results { color: var(--muted); font-size: .9rem; }
 @media (max-width: 850px) {
   .map-tools, .location-results { margin-left: 6%; margin-right: 6%; }
