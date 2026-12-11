@@ -286,7 +286,13 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
   padding-top: 1rem;
 }
 
-.card-map-button,
+.card-map-button { 
+  flex: 1;
+  min-width: 110px;
+  padding: .7rem .95rem;
+  border: 1px solid var(--olive); background: transparent; color: var(--olive-dark); font: 700 .76rem var(--sans); cursor: pointer;
+}
+  
 .card-findings-button { 
   flex: 1;
   min-width: 110px;
