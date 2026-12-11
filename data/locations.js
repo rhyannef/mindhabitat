@@ -82,7 +82,7 @@ window.researchLocations = [
     
     whyItMatters: "How do the results illustrate the point?"
   },
-  {name: "Chicago metropolitan area",
+  {name: "Chicago Metropolitan Area",
     coordinates: [41.87, -87.65],
     category: "Air & industrial pollution",
     note: "This review examined the impact of industrial activity on mental well-being in counties surrounding Chicago.",
