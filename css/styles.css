@@ -287,15 +287,11 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
 }
 
 .card-map-button,
-.card-findings-button {
+.card-findings-button { 
   flex: 1;
   min-width: 110px;
-  padding: .7rem .65rem;
-  border: 1px solid var(--olive);
-  background: transparent;
-  color: var(--olive-dark);
-  font: 700 .72rem var(--sans);
-  cursor: pointer;
+  padding: .7rem .95rem;
+  border: 1px solid var(--olive); background: transparent; color: var(--olive-dark); font: 700 .76rem var(--sans); cursor: pointer;
 }
 
 .card-map-button:hover,
