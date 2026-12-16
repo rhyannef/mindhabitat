@@ -305,15 +305,16 @@ h1 em, h2 em { color: var(--clay); font-weight: 500; }
 }
 
 #studyFindings li {
-  padding: .4rem 0;
+  padding: .4rem;
   color: #625D53;
   font-size: .88rem;
   line-height: 1.7;
 }
 
 /* dividers between findings */
+
 #studyFindings li + li::before {
-  content "";
+  content: "";
   display: block;
   width: 2.25rem;
   border-top: 1px solid var(--line);
