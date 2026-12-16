@@ -10,9 +10,9 @@ window.researchLocations = [
     sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also looked at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "finding 1",
-      "finding 2",
-      "finding 3",
+      "Anxiety, depression, and PTSS (post-traumatic stress symptoms) positively correlated with alcohol and drug use, pain, exposure to violence, housing insecurity, racism-related vigilance, ethnic discrimination, and everyday discrimination. The same three mental health outcomes were negatively correlatted with neighborhood social cohesion and depression was negatively correlated with social support.",
+      "The Social and Environmental Adversity factor was the most robust predictor of PTSS, anxiety, and depression symptoms.",
+      "Depression and anxiety symptoms were higher than the national average based on the Patient-Reported Outcomes Measurement Information System (PROMIS) Item Bank Emotional Distress module. Scales were scaled using a T-score metric for national reference.",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
