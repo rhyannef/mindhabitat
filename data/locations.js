@@ -26,9 +26,10 @@ window.researchLocations = [
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490512/",
     studyDetails: "This study used surveys administered to participants aged 18 or older to assess any changes in behavior or mentality as a result of the Flint water crisis.",
     keyFindings: [
-      "finding 1,",
-      "finding 2,",
-      "finding 3",
+      "Of the Flint residents who were surveyed, around 22 percent met the DSM 5 criteria for depression in the past year, 24 percent for PTSD, and 14 percent for both.",
+      "Of the three sociodemographic characteristics, race was not a significant predictor of mental health outcomes, but sex and income were. Participants who made less than $25,000 a year were significantly more likely to experience depression, PTSD, and the two together.",
+      "Having less confidence in public officials was associated with an increased risk of depression, PTSD, and other negative mental health outcomes.",
+      "Include behavioral statistics.",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
