@@ -10,9 +10,9 @@ window.researchLocations = [
     sourceUrl: "https://www.sciencedirect.com/science/article/pii/S0277953625003454",
     studyDetails: "This study looks at how racism mainly affects Black Americans' mental health. It also looked at the effects of environmental adversity. Participants aged 18 or older were assessed via self-report surveys.",
     keyFindings: [
-      "Anxiety, depression, and PTSS (post-traumatic stress symptoms) positively correlated with alcohol and drug use, pain, exposure to violence, housing insecurity, racism-related vigilance, ethnic discrimination, and everyday discrimination. The same three mental health outcomes were negatively correlated with neighborhood social cohesion and depression was negatively correlated with social support.",
+      "Anxiety, depression, and PTSS (post-traumatic stress symptoms) positively correlated with alcohol and drug use, pain, exposure to violence, housing insecurity, racism-related vigilance, ethnic discrimination, and everyday discrimination. The same three mental health outcomes were negatively correlated with neighborhood social cohesion and depression was negatively correlated with social support. (Fig 1)",
       "The Social and Environmental Adversity factor was the most robust predictor of PTSS, anxiety, and depression symptoms.",
-      "Depression and anxiety symptoms were higher than the national average based on the Patient-Reported Outcomes Measurement Information System (PROMIS) Item Bank Emotional Distress module. Scales were scaled using a T-score metric for national reference.",
+      "Depression and anxiety symptoms were higher than the national average based on the Patient-Reported Outcomes Measurement Information System (PROMIS) Item Bank Emotional Distress module. Scales were scaled using a T-score metric for national reference. (Table 2)",
     ],
     
     whyItMatters: "The results echo a common theme in this paper: our physical and social environments affect mental health and well-being. The Social and Environmental Adversity factor was--"
@@ -29,7 +29,7 @@ window.researchLocations = [
       "Of the Flint residents who were surveyed, around 22 percent met the DSM 5 criteria for depression in the past year, 24 percent for PTSD, and 14 percent for both. (Table 2)",
       "Of the three sociodemographic characteristics, race was not a significant predictor of mental health outcomes, but sex and income were. Participants who made less than $25,000 a year were significantly more likely to experience depression, PTSD, and the two together. (Table 2)",
       "Having less confidence in public officials was associated with an increased risk of depression, PTSD, and other negative mental health outcomes. (Table 2)",
-      "Over half of respondents either stopped using tap water for bathing, drinking, and cleaning or they used bottled water for cleaning. (Fig 1)",
+      "Over half of respondents either stopped using tap water for bathing, drinking, and cleaning, or they used bottled water for cooking. (Fig 1)",
     ],
     
     whyItMatters: "This study illustrates the long-term impacts of environmental adversity, not just the immediate effects. Through exploring the effects on mental health, behavior, and socioeconomic factors, they revealed that the Flint crisis has had long-lasting negative effects on health."
