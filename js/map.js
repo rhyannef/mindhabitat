@@ -124,14 +124,33 @@ filtered.forEach(item => {
     } else {
       whySection.hidden = true;
     }
-    const sourceLink = document.getElementById("studySource");
-    if (item.sourceUrl) {
-      sourceLink.href = item.sourceUrl;
-      sourceLink.textContent = "Read original source ↗";
-      sourceLink.hidden = false;
-    } else {
-      sourceLink.hidden = true;
-    }
+    
+const sourcesContainer = document.getElementById("studySources");
+const sourcesSection = document.getElementById("studySourcesSection");
+
+sourcesContainer.replaceChildren();
+
+// Support both multiple and single-source locations
+const sources = item.sources || (
+  item.sourceUrl
+    ? [{ title: item.sourceTitle, url: item.sourceUrl }]
+    : []
+);
+
+sources.forEach(source => {
+  const link = document.createElement("a");
+
+  link.href = source.url;
+  link.textContent = `${source.title} ↗`;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.className = "study-source-link";
+
+  sourcesContainer.appendChild(link);
+});
+
+sourcesSection.hidden = sources.length === 0;
+
     dialog.showModal();
   });
   cardsContainer.appendChild(card);
