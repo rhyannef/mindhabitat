@@ -55,10 +55,14 @@ window.researchLocations = [
     coordinates: [30.15, -90.45],
     category: "Air & industrial pollution",
     note: "Two studies: A quantitative review on 'Cancer Alley,' an area of Louisiana with elevated cancer rates due to industrial pollution. Another investigating the relation between cancer risk from pollution and various socioeconomic factors using linear regression models.",
-    sourceTitle1: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
-    sourceUrl1: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/",
-    sourceTitle2: "Air pollution is linked to higher cancer rates among black or impoverished communities in Lousiana",
-    sourceUrl2: "https://iopscience.iop.org/article/10.1088/1748-9326/ac4360/meta",
+    sources: [
+      {title: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
+       url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/"
+      },
+      {title: "Air pollution is linked to higher cancer rates among Black or impoverished communities in Louisiana",
+       url: "https://iopscience.iop.org/article/10.1088/1748-9326/ac4360/meta"
+      }
+      ],
     studyDetails: "This study used air toxics data from the EPA as well as cancer incidence rates from the Louisiana Tumor Registry. Statistical analyses were used to assess how industrial activity affected cancer risk.",
     keyFindings: [
       "In Cancer Alley, the cancer risk from air toxins was 826.31 cases per million. The acceptable threshold from the EPA is 30 million, meaning in Cancer Alley, the risk is over 27 times the threshold. (Fig 1)",
