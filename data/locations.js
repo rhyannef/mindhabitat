@@ -63,14 +63,15 @@ window.researchLocations = [
        url: "https://iopscience.iop.org/article/10.1088/1748-9326/ac4360/meta"
       }
       ],
-    studyDetails: "This study used air toxics data from the EPA as well as cancer incidence rates from the Louisiana Tumor Registry. Statistical analyses were used to assess how industrial activity affected cancer risk.",
+    studyDetails: "The Smith study used air toxics data from the EPA as well as cancer incidence rates from the Louisiana Tumor Registry (LTR). Statistical analyses were used to assess how industrial activity affected cancer risk. The Terrell study also used the LTR, the US Census Bureau's American Community Survey, and EPA data to correlate estimated cancer risk with socioeconomic factors.",
     keyFindings: [
-      "In Cancer Alley, the cancer risk from air toxins was 826.31 cases per million. The acceptable threshold from the EPA is 30 million, meaning in Cancer Alley, the risk is over 27 times the threshold. (Fig 1)",
-      "Higher cancer incidence aligns with the power plant generation capacity. (Figs 1 and 2)",
-      "Cancer incidence was ",
+      "In Cancer Alley, the cancer risk from air toxins was 826.31 cases per million. The acceptable threshold from the EPA is 30 million, meaning in Cancer Alley, the risk is over 27 times the threshold. (Fig 1, Smith)",
+      "Higher cancer incidence aligns with the power plant generation capacity. (Figs 1 and 2, Smith)",
+      "Cancer risk from air toxics was correlated with higher cancer incidence among the most impoverished census tracts. (Fig 6 and Table 4, Terrell",
+      "The average cancer risk in Louisiana (481 cases per 100,000 population annually) was higher than the US national average (448.7 per 100,000). (Fig 5, Terrell)",
     ],
     
-    whyItMatters: "How do the results illustrate the point?"
+    whyItMatters: "These studies together are very important for examining the health outcomes of environmental racism. Cancer Alley. That region of Louisiana has a high minority population and is often subjected to disproportionate levels of air pollution. One of the findings that was explored in the Terrell study was higher incidences of cancer among impoverished black residents. They discussed how this may be due to the fact that these people may be less likely to seek care taht would prevent the progression of cancer, leading to higher rates. Both of these papers are important to understand how socioeconomic factors can all play a role in cancer risk, not merely exposure."
   },
   {
     name: "Warren County, North Carolina",
