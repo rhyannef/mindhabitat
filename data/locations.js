@@ -34,22 +34,7 @@ window.researchLocations = [
     
     whyItMatters: "This study illustrates the long-term impacts of environmental adversity, not just the immediate effects. Through exploring the effects on mental health, behavior, and socioeconomic factors, they revealed that the Flint crisis has had long-lasting negative effects on health."
   },
-  {
-    name: "Example location",
-    coordinates: [40.7128, -74.0060],
-    category: "Green-space access",
-    note: "Placeholder. Replace with a specific study later.",
-    sourceTitle: "Add  source title",
-    sourceUrl: "https://www.epa.gov/",
-    studyDetails: "add study details.",
-    keyFindings: [
-      "finding 1,",
-      "finding 2,",
-      "finding 3",
-    ],
-    
-    whyItMatters: "How do the results illustrate the point?"
-  },
+
   {
     name: "Cancer Alley, Louisiana",
     coordinates: [30.15, -90.45],
