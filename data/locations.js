@@ -98,11 +98,11 @@ window.researchLocations = [
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3162363/",
    studyDetails: "A literature review using data from the 1995 Community, Crime, and Health Survey, the 1990 U.S. Census, and the 1995 Toxic Release Inventory to figure out associations between industrial activity and mental health.",
     keyFindings: [
-      "finding 1,",
-      "finding 2,",
-      "finding 3",
+      "Industrial activity was weakly but consistently correlated with disorder, depression, and feelings of powerlessness. (Table 1).",
+      "The average number of facilities and average waste are positively associated with perceptions of social disorder. Social disorder includes things like drug use and vandalism. (Table 2)",
+      "Perceived powerlessness had a positive linear relationship with the average number of facilities. Additionally, there is a significant positive association between perceived powerlessness and average waste. (Table 3)",
     ],
     
-    whyItMatters: "How do the results illustrate the point?"
+    whyItMatters: "The hypotheses of this study were about the relationships between residential proximity to industrial activity and distress, disorder, and powerlessness. This study importantly looks at perceptions of powerlessness and how that changes with proximity. One of the key symptoms of depression is feelings of powerlessness, and as was shown in the analyses, perception of disorder and feelings of powerlessness mediated the relationship between residential proximity and depression. Essentially, how one feels about their situation can have an effect on feelings of depression. Being victims of systemic racism and constant disparities can reasonably lead to feelings of powerlessness. This study was very good at highlighting more than just the relationship between depression and industrial activity. They actually examined how people feel about the situation and how much that factors in, and it clearly does."
   },
 ];
