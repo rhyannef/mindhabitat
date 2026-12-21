@@ -26,13 +26,13 @@ window.researchLocations = [
     sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490512/",
     studyDetails: "This study used surveys administered to participants aged 18 or older to assess any changes in behavior or mentality as a result of the Flint water crisis.",
     keyFindings: [
-      "Of the Flint residents who were surveyed, around 22 percent met the DSM 5 criteria for depression in the past year, 24 percent for PTSD, and 14 percent for both.",
-      "Of the three sociodemographic characteristics, race was not a significant predictor of mental health outcomes, but sex and income were. Participants who made less than $25,000 a year were significantly more likely to experience depression, PTSD, and the two together.",
-      "Having less confidence in public officials was associated with an increased risk of depression, PTSD, and other negative mental health outcomes.",
-      "Include behavioral statistics.",
+      "Of the Flint residents who were surveyed, around 22 percent met the DSM 5 criteria for depression in the past year, 24 percent for PTSD, and 14 percent for both. (Table 2)",
+      "Of the three sociodemographic characteristics, race was not a significant predictor of mental health outcomes, but sex and income were. Participants who made less than $25,000 a year were significantly more likely to experience depression, PTSD, and the two together. (Table 2)",
+      "Having less confidence in public officials was associated with an increased risk of depression, PTSD, and other negative mental health outcomes. (Table 2)",
+      "Over half of respondents either stopped using tap water for bathing, drinking, and cleaning or they used bottled water for cleaning. (Fig 1)",
     ],
     
-    whyItMatters: "How do the results illustrate the point?"
+    whyItMatters: "This study illustrates the long-term impacts of environmental adversity, not just the immediate effects. Through exploring the effects on mental health, behavior, and socioeconomic factors, they revealed that the Flint crisis has had long-lasting negative effects on health."
   },
   {
     name: "Example location",
@@ -54,14 +54,16 @@ window.researchLocations = [
     name: "Cancer Alley, Louisiana",
     coordinates: [30.15, -90.45],
     category: "Air & industrial pollution",
-    note: "A quantitative review on 'Cancer Alley,' an area of Louisiana with elevated cancer rates due to industrial pollution. ",
-    sourceTitle: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
-    sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/",
+    note: "Two studies: A quantitative review on 'Cancer Alley,' an area of Louisiana with elevated cancer rates due to industrial pollution. Another investigating the relation between cancer risk from pollution and various socioeconomic factors using linear regression models.",
+    sourceTitle1: "Social vulnerability and cancer risk from air toxins in Louisiana: a spatial analysis of environmental health disparities",
+    sourceUrl1: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130002/",
+    sourceTitle2: "Air pollution is linked to higher cancer rates among black or impoverished communities in Lousiana",
+    sourceUrl2: "https://iopscience.iop.org/article/10.1088/1748-9326/ac4360/meta",
     studyDetails: "This study used air toxics data from the EPA as well as cancer incidence rates from the Louisiana Tumor Registry. Statistical analyses were used to assess how industrial activity affected cancer risk.",
     keyFindings: [
-      "finding 1,",
-      "finding 2,",
-      "finding 3",
+      "In Cancer Alley, the cancer risk from air toxins was 826.31 cases per million. The acceptable threshold from the EPA is 30 million, meaning in Cancer Alley, the risk is over 27 times the threshold. (Fig 1)",
+      "Higher cancer incidence aligns with the power plant generation capacity. (Figs 1 and 2)",
+      "Cancer incidence was ",
     ],
     
     whyItMatters: "How do the results illustrate the point?"
