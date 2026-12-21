@@ -15,7 +15,7 @@ window.researchLocations = [
       "Depression and anxiety symptoms were higher than the national average based on the Patient-Reported Outcomes Measurement Information System (PROMIS) Item Bank Emotional Distress module. Scales were scaled using a T-score metric for national reference. (Table 2)",
     ],
     
-    whyItMatters: "The results echo a common theme in this paper: our physical and social environments affect mental health and well-being. The Social and Environmental Adversity factor was--"
+    whyItMatters: "The results echo a common theme in this paper: our physical and social environments affect mental health and well-being. The study examined structural racism and the differential effects it can have on social, behavioral, and environmental aspects of people's lives. The Social and Environmental Adversity factor had the strongest relationship with negative mental health outcomes. That factor was comprised of things like housing insecurity and everyday discrimination. This category, which was comprised of multiple risk factors, being the most closely correlated with poorer mental health highlights the fact that systemic racism and, subsequently, environmental racism create a multifaceted issue that must be solved with multifaceted solutions."
   },
   {
     name: "Flint, Michigan",
@@ -67,7 +67,7 @@ window.researchLocations = [
     keyFindings: [
       "In Cancer Alley, the cancer risk from air toxins was 826.31 cases per million. The acceptable threshold from the EPA is 30 million, meaning in Cancer Alley, the risk is over 27 times the threshold. (Fig 1, Smith)",
       "Higher cancer incidence aligns with the power plant generation capacity. (Figs 1 and 2, Smith)",
-      "Cancer risk from air toxics was correlated with higher cancer incidence among the most impoverished census tracts. (Fig 6 and Table 4, Terrell",
+      "Cancer risk from air toxics was correlated with higher cancer incidence among the most impoverished census tracts. (Fig 6 and Table 4, Terrell)",
       "The average cancer risk in Louisiana (481 cases per 100,000 population annually) was higher than the US national average (448.7 per 100,000). (Fig 5, Terrell)",
     ],
     
@@ -77,18 +77,18 @@ window.researchLocations = [
     name: "Warren County, North Carolina",
     coordinates: [36.40, -78.10],
     category: "Socioeconomic disparities",
-    note: "Warren County, NC residents faced PCB-laced dirt being buried in their community and protested. The movement is quintessential when discussing environmental racism, as it inspired the coining of the phrase.",
+    note: "Warren County, NC, residents faced polychlorinated biphenyl (PCB)-laced dirt being buried in their community and protested. The movement is quintessential when discussing environmental racism, as it inspired the coining of the phrase.",
     sourceTitle: "Dumping on Warren County",
     sourceUrl: "https://www.facingsouth.org/2022/09/archives-dumping-warren-county",
     studyDetails: "This is not a scientific study or literature review, but rather an important historical case of environmental racism and resilience.",
     keyFindings: [
       // will just be important sections from the history of Warren County
-      "finding 1,",
-      "finding 2,",
-      "finding 3",
+      "Warren County, North Carolina, a majority black community, was subjected to being a dumping ground for polychlorinated biphenyl (PCB). The decision was due to the Ward Transformer Company being sued for leaking gallons of PCB liquid along NC roadways in 1978. They eventually decided to dump waste in Warren County.",
+      "Multiracial groups protested the unfair dumping of chemicals during the fall of 1982, but uproar about the waste had begun years earlier at public hearings, through letters to the governor, and county commissioner meetings.",
+      "Though demonstrators were unable to stop the PCB dump, they prevented additional waste from being dumped in the county.",
     ],
     
-    whyItMatters: "How do the results illustrate the point?"
+    whyItMatters: "The Warren County protests were very important for bringing national attention to the issue of disproportionate exposures of predominantly minority communities to hazardous waste. Benjamin Chavis Jr., who was present at the protests, went on to coin the term \"environmental racism\" when describing the correlations between toxic waste facilities and minority communities."
   },
   {name: "Chicago Metropolitan Area",
     coordinates: [41.87, -87.65],
